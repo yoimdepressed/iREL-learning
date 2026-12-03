@@ -1,0 +1,24 @@
+# Raw source material: kept locally, not published
+/irel learning/
+/2024101006_assignment1/
+/.agent/
+*.zip
+*.pdf
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+wandb/
+.cache/
+
+# Model weights and large run products
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+
+.DS_Store
+Thumbs.db
