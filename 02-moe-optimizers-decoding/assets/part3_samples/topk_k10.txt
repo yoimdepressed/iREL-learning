@@ -1,0 +1,130 @@
+=== Sample 0 ===
+PROMPT:    David had achieved his lifelong goal. He had just become a pilot!
+GENERATED: 
+
+A few months before this day, on September 1st, 1873, I was walking through a small field. I had a great idea that we would meet in a day's time! There would be a meeting, we were to be married, and it would be a good time and we were to live
+REFERENCE: He had learned how to fly many kinds of planes. He decided to buy a small plane of his own. He couldn't wait to get up in the air.
+GEN_PPL:   12.255627999419007 | TIME: 0.8901s
+
+=== Sample 1 ===
+PROMPT:    Dave went to Mammoth Mountain to go skiing. He put on his boots, skis and goggles.
+GENERATED:  He didn't have any of the other things that the other people had. He was really tired after the trip. He didn't get out of bed or anything. He was really tired. He just wasn't feeling good for his body. It was hard for him. His mind couldn't do it. He got out
+REFERENCE: With great excitement, he climbed into the chair lift. There was a foot of fresh powder from a recent storm. Dave jumped off the chair lift and took off down the mountain.
+GEN_PPL:   8.954185072867247 | TIME: 0.7536s
+
+=== Sample 2 ===
+PROMPT:    Harriet was reading a great book. It was a mystery about a missing person.
+GENERATED: 
+
+I have read a few books on this topic but have not read the rest. I am not a big fan.
+
+But I think you are right in a way. It is one thing for someone to have the chance to read the book. It was a really hard read. The author was a very
+REFERENCE: She read the entire thing in one evening. When she was finished, she quietly closed the book. She was so stunned she needed to reflect on what she'd read.
+GEN_PPL:   8.05302380929451 | TIME: 0.7379s
+
+=== Sample 3 ===
+PROMPT:    Tina and her friends were heading to the shop. On the way, someone snatched her bag from her hands.
+GENERATED: 
+
+"What did I tell you?" she demanded.
+
+"I was just telling you the truth."
+
+"No one knew."
+
+"You're right. You're right. You're right, I'm just saying that you should've stayed with her until the end. I've been through
+REFERENCE: Rather than leaving it, she gave chase. The robber didn't expect her to be so fast, let alone run. He dropped the bag after 100 metres and Tina got her bag back.
+GEN_PPL:   6.361958015464707 | TIME: 0.7473s
+
+=== Sample 4 ===
+PROMPT:    Jimmy had never played football before. He was finally old enough for flag football.
+GENERATED:  He was old enough for the game of football, too.
+
+The first time he got to training on Saturday, he looked up and said, "I'll do it." He was the best. He wanted to win. He wanted to be the best player in the world and he wanted that.
+
+When
+REFERENCE: He got out on the field, excited to play. He threw the ball to his friend running down the field. He caught it and scored a touchdown.
+GEN_PPL:   6.603426885748962 | TIME: 0.7366s
+
+=== Sample 5 ===
+PROMPT:    John was going to school. John was at the door where the person checked for id.
+GENERATED:  and found the person sitting on the couch in front of him. He had a large, dark, curly brown hair with a long fringe on it. He was wearing a blue jacket, blue jeans, and a gray sweatshirt, which he was carrying around. He had been in school a few days and had a hard
+REFERENCE: John had uncontrollable diarrhea. John had pooped his pants. John was so embarrassed that he went home.
+GEN_PPL:   7.74123135168107 | TIME: 0.7438s
+
+=== Sample 6 ===
+PROMPT:    Larry is an older gentleman. He has been battling high blood pressure for quite some time.
+GENERATED:  I’m not the type of guy you want to see with your own kids. I don’t have a problem with being a kid. I just think it’s a bit of a waste of time to be so young in my life and have my kids grow up in a house that doesn’t have a
+REFERENCE: One evening after eating his dinner of steak and potatoes. He grabs his chest in serious pain. Larry is rushed to the hospital for help.
+GEN_PPL:   7.125390500266171 | TIME: 0.7549s
+
+=== Sample 7 ===
+PROMPT:    I went on my first coaster yesterday. I was very scared.
+GENERATED:  I had been on two separate coasters before. And I was scared. I didn't know how far away I was going in. I just knew that it was going to be a long day. I couldn't stand up and go down the aisle. It was very, very difficult. The coasters were so small
+REFERENCE: I did not know what to expect. We got strapped in. As soon as we moved I hated it.
+GEN_PPL:   7.083045340194968 | TIME: 0.7368s
+
+=== Sample 8 ===
+PROMPT:    Jessica like to drink energy drinks. She drank two everyday.
+GENERATED:  It was a great opportunity to learn about the natural energy and the natural benefits of exercise.
+
+We’re still trying to find some answers on this one!
+
+It’s the first time we’ve heard the word 'energy' in the same sentence. I’ll be going over some of the
+REFERENCE: She knew it was bad for her. She went to the dentist. She found out she had four cavities.
+GEN_PPL:   8.388654758234049 | TIME: 0.7312s
+
+=== Sample 9 ===
+PROMPT:    The man flossed his teeth. His gums bleed.
+GENERATED: 
+
+"Well," said a voice, "it was a pleasure to meet you at a bar. You're going to be a friend of mine."
+
+"That's not true," replied the man, "and the men are going to kill my mother. My mother is a good woman, but there is
+REFERENCE: He spit blood into the sink. His wife saw the blood. His wife made him an appointment with the dentist.
+GEN_PPL:   7.766498889437796 | TIME: 0.7347s
+
+=== Sample 10 ===
+PROMPT:    Jane was a new elementary school teacher. She worried that the students in her class wouldn't like her.
+GENERATED:  She would be a teacher and she wouldn't like me. She wanted to have the best school in the world. She wanted a place in the school where she could spend her free time, free to be a teacher, and be a mom.
+
+"What would you like?" I asked.
+
+"I
+REFERENCE: On her first day they seemed to be indifferent to her teaching style. But by the third day Jane noticed a change in her students. The children were less guarded and much more friendly to her.
+GEN_PPL:   5.557748238851677 | TIME: 0.7448s
+
+=== Sample 11 ===
+PROMPT:    My uncle couldn't afford health care. He got sick last year.
+GENERATED:  He had a heart attack, a stroke, and a kidney disease. His doctor prescribed a kidney dialysis. The patient went into dialysis for a month, and when he got sick, his doctor took him to my aunt's place, where he has been doing all sorts of tests, and he's been diagnosed with leukemia."
+REFERENCE: The costs made him go bankrupt. He was still not able to get all the treatment necessary. He passed away poor and desperate.
+GEN_PPL:   7.877175288688103 | TIME: 0.7251s
+
+=== Sample 12 ===
+PROMPT:    Jessica broke her phone by dropping it down a flight of stairs. Rather than be sad, Jessica was happy.
+GENERATED: 
+
+But as they were approaching their last destination, a door opened and they heard footsteps coming closer. A man was standing in the doorway, a man that looked to be about his mid-thirties, probably around his mid-thirties, with long, thick black hair. The man looked to be
+REFERENCE: Jessica had been wanting a new phone for a few weeks. Jessica ordered the newest Samsung Galaxy with express shipping. When her phone arrived the next day, Jessica jumped for joy.
+GEN_PPL:   6.821058191254347 | TIME: 0.786s
+
+=== Sample 13 ===
+PROMPT:    Ryan asked Heather to go out with him tonight. She felt like he asked her at the last minute but she agreed to go.
+GENERATED:  "I'll see you later!" she said. "Thanks."
+
+"No problem," she said. "I'll be home soon, too."
+
+Heather walked in, then left.
+
+"So," he said, "you're a real nice guy, aren't you?"
+
+"
+REFERENCE: He was nervous and all fidgety. Heather sensed something was up and thought he was about to propose. He told Heather he no longer wanted to date her.
+GEN_PPL:   5.164121276469662 | TIME: 0.7572s
+
+=== Sample 14 ===
+PROMPT:    Katie was making a casserole in home ec class. She had assembled all her ingredients carefully.
+GENERATED:  After she had made the recipe it was decided to prepare a little cake with her. The recipe called for a large piece of cake to be served with the casserole. The cake was to be baked with the same ingredients as the casserole, and the same cake. The cake was to be served as a
+REFERENCE: She tried hard because the meal was half her final grade. But poor Katie's casserole was tasteless and burned! Her final grade went down to a "C".
+GEN_PPL:   7.5743688018762025 | TIME: 0.7448s
+

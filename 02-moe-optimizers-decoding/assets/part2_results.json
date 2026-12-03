@@ -1,0 +1,1194 @@
+{
+  "adamw": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.615274520874023,
+      "val_ppl": 274.5887491930141,
+      "bleu": 0.6496095872645045
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.20948324584961,
+      "val_ppl": 182.99946802127175,
+      "bleu": 0.9811974170952027
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 4.926595565795899,
+      "val_ppl": 137.9092094069403,
+      "bleu": 0.8502887558449697
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 4.738188705444336,
+      "val_ppl": 114.22711523756388,
+      "bleu": 1.2038329412761877
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 4.586608215332031,
+      "val_ppl": 98.16092417381799,
+      "bleu": 1.3239332365658525
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 4.4753237762451175,
+      "val_ppl": 87.82303081811412,
+      "bleu": 1.0541532815856027
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 4.401279174804688,
+      "val_ppl": 81.55512523095435,
+      "bleu": 1.639956636881947
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 4.342475555419922,
+      "val_ppl": 76.89766834339945,
+      "bleu": 1.6017570766521632
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 4.301961181640625,
+      "val_ppl": 73.8444742079227,
+      "bleu": 1.5291547685453033
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 4.278323974609375,
+      "val_ppl": 72.11946460288684,
+      "bleu": 1.421942198647372
+    }
+  ],
+  "mars": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.889486770629883,
+      "val_ppl": 361.21984815555754,
+      "bleu": 0.4255647442624712
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.425260437011719,
+      "val_ppl": 227.0704761714059,
+      "bleu": 0.35551787379627314
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 5.108601272583008,
+      "val_ppl": 165.4387891925722,
+      "bleu": 0.7820046253923127
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 4.885091552734375,
+      "val_ppl": 132.30257744256767,
+      "bleu": 1.041186163057836
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 4.73119448852539,
+      "val_ppl": 113.4309734552691,
+      "bleu": 1.4381958795707535
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 4.604462051391602,
+      "val_ppl": 99.92921160716415,
+      "bleu": 1.36262977108833
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 4.513321701049804,
+      "val_ppl": 91.22433576831553,
+      "bleu": 1.3563896611518649
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 4.447720764160156,
+      "val_ppl": 85.43200224608522,
+      "bleu": 1.5666683515893927
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 4.397470367431641,
+      "val_ppl": 81.2450882789883,
+      "bleu": 1.3806098667586564
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 4.369289642333984,
+      "val_ppl": 78.98750238814056,
+      "bleu": 1.4129176179934364
+    }
+  ],
+  "lion": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 6.451191345214844,
+      "val_ppl": 633.4565088378375,
+      "bleu": 0.07605985138752165
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.9198880310058595,
+      "val_ppl": 372.3700176455594,
+      "bleu": 0.284612041872737
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 5.6555568237304685,
+      "val_ppl": 285.8756207460822,
+      "bleu": 0.326012647641818
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 5.471179382324219,
+      "val_ppl": 237.74041432691462,
+      "bleu": 0.3662259269270645
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 5.338614349365234,
+      "val_ppl": 208.2239846023898,
+      "bleu": 0.6215810300822578
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 5.231190689086914,
+      "val_ppl": 187.01534813726462,
+      "bleu": 0.818056779005441
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 5.150644927978516,
+      "val_ppl": 172.54273207694283,
+      "bleu": 0.5560213034551308
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 5.08576969909668,
+      "val_ppl": 161.70435504609807,
+      "bleu": 0.503803843609532
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 5.037913406372071,
+      "val_ppl": 154.1480349144778,
+      "bleu": 0.550785340636502
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 5.00406494140625,
+      "val_ppl": 149.01767773224012,
+      "bleu": 0.5453832668760735
+    }
+  ],
+  "muon": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.3849966430664065,
+      "val_ppl": 218.10937192756307,
+      "bleu": 0.6904336770003583
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 4.886755645751953,
+      "val_ppl": 132.52292452607017,
+      "bleu": 0.9753719058941971
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 4.636660278320313,
+      "val_ppl": 103.19911509195207,
+      "bleu": 1.2303226204400137
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 4.464240005493164,
+      "val_ppl": 86.85499513084609,
+      "bleu": 1.5939852907464125
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 4.331652053833007,
+      "val_ppl": 76.06985431268579,
+      "bleu": 1.8010434761400498
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 4.2258154449462895,
+      "val_ppl": 68.43028193094104,
+      "bleu": 2.292191589138647
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 4.15280386352539,
+      "val_ppl": 63.61211015901362,
+      "bleu": 2.1409226418608203
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 4.098548919677734,
+      "val_ppl": 60.25279248995662,
+      "bleu": 2.2453628780513544
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 4.0566533203125,
+      "val_ppl": 57.78061393161704,
+      "bleu": 2.224934099570481
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 4.034405624389648,
+      "val_ppl": 56.509322491425024,
+      "bleu": 2.2943336358476607
+    }
+  ],
+  "sophia": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 6.577598937988281,
+      "val_ppl": 718.8113449666257,
+      "bleu": 0.19749526050707822
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.937411712646484,
+      "val_ppl": 378.95282030359647,
+      "bleu": 0.297908898123858
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 5.725213790893554,
+      "val_ppl": 306.49878488845746,
+      "bleu": 0.4162659979285209
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 5.613705383300781,
+      "val_ppl": 274.15821953793204,
+      "bleu": 0.3682144284778356
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 5.518850708007813,
+      "val_ppl": 249.34829844531583,
+      "bleu": 0.426937867860486
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 5.437857269287109,
+      "val_ppl": 229.94893655296457,
+      "bleu": 0.36521806243389526
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 5.36951742553711,
+      "val_ppl": 214.7592053857635,
+      "bleu": 0.36898853554888295
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 5.316307449340821,
+      "val_ppl": 203.63057582132916,
+      "bleu": 0.4471029575593874
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 5.274592193603516,
+      "val_ppl": 195.31081127151842,
+      "bleu": 0.5475608156806514
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 5.248905334472656,
+      "val_ppl": 190.35777626929956,
+      "bleu": 0.5099943631631388
+    }
+  ],
+  "lion__lr3e-4": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 6.482779418945312,
+      "val_ppl": 653.785567298875,
+      "bleu": 0.14497267935490635
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.9958234252929685,
+      "val_ppl": 401.74735676501587,
+      "bleu": 0.26293677856622993
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 5.747612197875976,
+      "val_ppl": 313.4413301418018,
+      "bleu": 0.4058727892533626
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 5.576344253540039,
+      "val_ppl": 264.1043403176441,
+      "bleu": 0.3609342585684443
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 5.454557159423828,
+      "val_ppl": 233.82130257864245,
+      "bleu": 0.40468934583117994
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 5.360621917724609,
+      "val_ppl": 212.85728501179352,
+      "bleu": 0.6101942848502473
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 5.295222534179688,
+      "val_ppl": 199.38199033775757,
+      "bleu": 0.47996300849056983
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 5.240114944458008,
+      "val_ppl": 188.69179023475328,
+      "bleu": 0.5850746509091506
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 5.199990234375,
+      "val_ppl": 181.2704716470578,
+      "bleu": 0.530274179802523
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 5.174745910644531,
+      "val_ppl": 176.75169784529692,
+      "bleu": 0.6222277508089138
+    }
+  ],
+  "lion__lr6e-4": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 6.520290130615234,
+      "val_ppl": 678.7752902665585,
+      "bleu": 0.06200266998032908
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 6.170897979736328,
+      "val_ppl": 478.61570037733765,
+      "bleu": 0.26711374702267326
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 6.084392944335938,
+      "val_ppl": 438.9532627115507,
+      "bleu": 0.4975718732694505
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 6.066938903808594,
+      "val_ppl": 431.3582294971707,
+      "bleu": 0.33932942982048714
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 6.053721130371094,
+      "val_ppl": 425.6941498736931,
+      "bleu": 0.2945699770238018
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 6.018506591796875,
+      "val_ppl": 410.96439961248626,
+      "bleu": 0.32596021190545527
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 5.980075653076172,
+      "val_ppl": 395.4702855672753,
+      "bleu": 0.35346370332884447
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 5.939744476318359,
+      "val_ppl": 379.8378595685285,
+      "bleu": 0.453784591155272
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 5.911699981689453,
+      "val_ppl": 369.3334821932865,
+      "bleu": 0.36135088006142024
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 5.889425415039063,
+      "val_ppl": 361.19768597825157,
+      "bleu": 0.4989719769833413
+    }
+  ],
+  "lion__lr1.2e-3": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 6.708736419677734,
+      "val_ppl": 819.5344373377592,
+      "bleu": 0.0553380260800667
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 6.496066192626953,
+      "val_ppl": 662.5302337227058,
+      "bleu": 0.2292694607174928
+    }
+  ],
+  "sophia__lr8e-4": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 6.521418731689453,
+      "val_ppl": 679.5417892427301,
+      "bleu": 0.2522905669182523
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 6.228842193603516,
+      "val_ppl": 507.1679411449324,
+      "bleu": 0.3910207570180539
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 6.198877029418945,
+      "val_ppl": 492.1960089937719,
+      "bleu": 0.30238688541883135
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 6.153817718505859,
+      "val_ppl": 470.51023794692577,
+      "bleu": 0.2993919362704721
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 6.120060333251953,
+      "val_ppl": 454.89213879363604,
+      "bleu": 0.2845215856445583
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 6.097238342285157,
+      "val_ppl": 444.62816219159765,
+      "bleu": 0.3388406544377776
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 6.0654122924804685,
+      "val_ppl": 430.7002155311218,
+      "bleu": 0.32241317308199174
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 6.047849822998047,
+      "val_ppl": 423.20209165168365,
+      "bleu": 0.37949493873949586
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 6.032103881835938,
+      "val_ppl": 416.5905653704104,
+      "bleu": 0.43488666073960597
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 6.017233795166016,
+      "val_ppl": 410.4416582515485,
+      "bleu": 0.3143797319534357
+    }
+  ],
+  "sophia__lr1.6e-3": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 6.852631164550782,
+      "val_ppl": 946.3676827772717,
+      "bleu": 0.16076004724239
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 6.523782836914062,
+      "val_ppl": 681.1501980116909,
+      "bleu": 0.1688419364431323
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 6.64154296875,
+      "val_ppl": 766.2764219045828,
+      "bleu": 0.22255850161879034
+    }
+  ],
+  "adamw__lr3e-4": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.76155923461914,
+      "val_ppl": 317.84353538983356,
+      "bleu": 0.3354908951509271
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.3832470703125,
+      "val_ppl": 217.72810733539254,
+      "bleu": 0.5588985298667613
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 5.137328369140625,
+      "val_ppl": 170.26028751570215,
+      "bleu": 0.8268784727626775
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 4.9562106018066405,
+      "val_ppl": 142.05447372303655,
+      "bleu": 0.9018335331982701
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 4.824591064453125,
+      "val_ppl": 124.53553096338452,
+      "bleu": 1.433755906382602
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 4.728291564941406,
+      "val_ppl": 113.10216948457364,
+      "bleu": 1.3466514397576121
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 4.667309310913086,
+      "val_ppl": 106.41103787068103,
+      "bleu": 1.2572758526073866
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 4.623886978149414,
+      "val_ppl": 101.8893049254213,
+      "bleu": 1.3787384133170446
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 4.5882806396484375,
+      "val_ppl": 98.32522824509265,
+      "bleu": 1.2697897529563515
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 4.568780395507813,
+      "val_ppl": 96.42643591524015,
+      "bleu": 1.4181564567100033
+    }
+  ],
+  "adamw__lr1.2e-3": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.684194259643554,
+      "val_ppl": 294.18071625632047,
+      "bleu": 0.4233691685696902
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.256111755371093,
+      "val_ppl": 191.734529299109,
+      "bleu": 0.5390372092303876
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 4.958566101074219,
+      "val_ppl": 142.38947732732578,
+      "bleu": 0.8394537095436025
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 4.751373443603516,
+      "val_ppl": 115.74314208941811,
+      "bleu": 1.1316535372664316
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 4.5899234313964845,
+      "val_ppl": 98.48688886969157,
+      "bleu": 1.104488704038452
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 4.470024429321289,
+      "val_ppl": 87.35885710496137,
+      "bleu": 1.454831349075735
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 4.382895263671875,
+      "val_ppl": 80.06952050923341,
+      "bleu": 1.557040927265754
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 4.31128628540039,
+      "val_ppl": 74.53630226289582,
+      "bleu": 1.5152585168180508
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 4.255813171386719,
+      "val_ppl": 70.51413395718924,
+      "bleu": 1.2090129688898132
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 4.229481246948242,
+      "val_ppl": 68.68159414441539,
+      "bleu": 1.8509891679829398
+    }
+  ],
+  "mars__lr5e-4": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.950050598144531,
+      "val_ppl": 383.7727567592716,
+      "bleu": 0.30587053768535827
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.4797013549804685,
+      "val_ppl": 239.77508904440796,
+      "bleu": 0.559353741989789
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 5.188879180908203,
+      "val_ppl": 179.26751383660334,
+      "bleu": 0.8740578341163794
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 4.976102813720703,
+      "val_ppl": 144.90854419259935,
+      "bleu": 0.6459758650608046
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 4.835891845703125,
+      "val_ppl": 125.95086186677129,
+      "bleu": 1.0146822594908032
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 4.732144302368164,
+      "val_ppl": 113.5387629459279,
+      "bleu": 1.168069356274914
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 4.6617746276855465,
+      "val_ppl": 105.82371331112579,
+      "bleu": 1.257542335924857
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 4.6127621459960935,
+      "val_ppl": 100.76208520057331,
+      "bleu": 1.1690650429484428
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 4.575569854736328,
+      "val_ppl": 97.0833467817571,
+      "bleu": 1.2998031979478823
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 4.552698883056641,
+      "val_ppl": 94.88815507840008,
+      "bleu": 1.4131022372785509
+    }
+  ],
+  "mars__lr2e-3": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.88491813659668,
+      "val_ppl": 359.5733308951001,
+      "bleu": 0.25631835090928473
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.4367449035644535,
+      "val_ppl": 229.69329144976726,
+      "bleu": 0.5169934461318959
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 5.0970611572265625,
+      "val_ppl": 163.5405803215309,
+      "bleu": 0.8109384518128406
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 4.838955108642578,
+      "val_ppl": 126.33727401296265,
+      "bleu": 0.6634674497038131
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 4.648297760009766,
+      "val_ppl": 104.40710827017112,
+      "bleu": 1.2279056909208719
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 4.504310607910156,
+      "val_ppl": 90.40599738121956,
+      "bleu": 1.405751459538066
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 4.399546508789062,
+      "val_ppl": 81.41393978599922,
+      "bleu": 1.0582267350221835
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 4.322804672241211,
+      "val_ppl": 75.39980375119384,
+      "bleu": 1.2164886061916655
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 4.258755554199219,
+      "val_ppl": 70.7219190747522,
+      "bleu": 1.6354556894543844
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 4.2278396453857425,
+      "val_ppl": 68.56893882502627,
+      "bleu": 1.3985716430691095
+    }
+  ],
+  "muon__lr0.01": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.4257246704101565,
+      "val_ppl": 227.17591434231036,
+      "bleu": 0.42172764994026796
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 4.923377716064453,
+      "val_ppl": 137.46615152363734,
+      "bleu": 1.0861121530421385
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 4.637620819091797,
+      "val_ppl": 103.29828967256792,
+      "bleu": 1.4346494919491641
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 4.447517761230468,
+      "val_ppl": 85.41466105955557,
+      "bleu": 1.5289028761310224
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 4.312554077148437,
+      "val_ppl": 74.63085869810378,
+      "bleu": 1.7749957246259893
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 4.209721878051758,
+      "val_ppl": 67.33780908287164,
+      "bleu": 2.8756257387748962
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 4.1396758728027345,
+      "val_ppl": 62.782468645331804,
+      "bleu": 2.2328695156139684
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 4.082852752685547,
+      "val_ppl": 59.314438145622724,
+      "bleu": 2.547080128986415
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 4.042082778930664,
+      "val_ppl": 56.9448228560172,
+      "bleu": 2.6445151525537702
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 4.02043083190918,
+      "val_ppl": 55.72510881081684,
+      "bleu": 2.9386228752674604
+    }
+  ],
+  "muon__lr0.04": [
+    {
+      "step": 247,
+      "tokens_seen": 4046848,
+      "dataset_fraction": 0.1,
+      "val_loss": 5.4475410919189455,
+      "val_ppl": 232.18653805077466,
+      "bleu": 0.3758781183370079
+    },
+    {
+      "step": 493,
+      "tokens_seen": 8077312,
+      "dataset_fraction": 0.2,
+      "val_loss": 5.295554565429687,
+      "val_ppl": 199.44820238086217,
+      "bleu": 0.5379168459188371
+    },
+    {
+      "step": 740,
+      "tokens_seen": 12124160,
+      "dataset_fraction": 0.3,
+      "val_loss": 5.313610961914063,
+      "val_ppl": 203.0822281724488,
+      "bleu": 0.8972553072378076
+    },
+    {
+      "step": 986,
+      "tokens_seen": 16154624,
+      "dataset_fraction": 0.4,
+      "val_loss": 5.3300926361083985,
+      "val_ppl": 206.4570986526555,
+      "bleu": 0.49172771591626446
+    },
+    {
+      "step": 1233,
+      "tokens_seen": 20201472,
+      "dataset_fraction": 0.5,
+      "val_loss": 5.329248504638672,
+      "val_ppl": 206.28289525416395,
+      "bleu": 0.8573731538033196
+    },
+    {
+      "step": 1480,
+      "tokens_seen": 24248320,
+      "dataset_fraction": 0.6,
+      "val_loss": 5.298679656982422,
+      "val_ppl": 200.0724712138982,
+      "bleu": 1.0176636439965945
+    },
+    {
+      "step": 1726,
+      "tokens_seen": 28278784,
+      "dataset_fraction": 0.7,
+      "val_loss": 5.255782852172851,
+      "val_ppl": 191.67147756873538,
+      "bleu": 0.658973412169391
+    },
+    {
+      "step": 1973,
+      "tokens_seen": 32325632,
+      "dataset_fraction": 0.8,
+      "val_loss": 5.2239541015625,
+      "val_ppl": 185.66688023977358,
+      "bleu": 0.9576799311844593
+    },
+    {
+      "step": 2219,
+      "tokens_seen": 36356096,
+      "dataset_fraction": 0.9,
+      "val_loss": 5.194412048339844,
+      "val_ppl": 180.262126217379,
+      "bleu": 0.725490402600327
+    },
+    {
+      "step": 2466,
+      "tokens_seen": 40402944,
+      "dataset_fraction": 1.0,
+      "val_loss": 5.172423492431641,
+      "val_ppl": 176.3416827805776,
+      "bleu": 0.9193481251011294
+    }
+  ]
+}

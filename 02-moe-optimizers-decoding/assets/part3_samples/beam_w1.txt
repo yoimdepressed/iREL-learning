@@ -1,0 +1,146 @@
+=== Sample 0 ===
+PROMPT:    David had achieved his lifelong goal. He had just become a pilot!
+GENERATED: 
+
+He had been a pilot for a long time. He had been a pilot for a long time. He had been a pilot for a long time. He had been a pilot for a long time. He had been a pilot for a long time. He had been a pilot for a long time. He had
+REFERENCE: He had learned how to fly many kinds of planes. He decided to buy a small plane of his own. He couldn't wait to get up in the air.
+GEN_PPL:   1.6256245126345188 | TIME: 0.7819s
+
+=== Sample 1 ===
+PROMPT:    Dave went to Mammoth Mountain to go skiing. He put on his boots, skis and goggles.
+GENERATED:  He was a good skier, but he was a bad skier. He was a bad skier. He was a bad skier. He was a bad skier. He was a bad skier. He was a bad skier. He was a bad skier. He was a bad skier.
+REFERENCE: With great excitement, he climbed into the chair lift. There was a foot of fresh powder from a recent storm. Dave jumped off the chair lift and took off down the mountain.
+GEN_PPL:   1.8008563820477714 | TIME: 0.7851s
+
+=== Sample 2 ===
+PROMPT:    Harriet was reading a great book. It was a mystery about a missing person.
+GENERATED: 
+
+"I was reading a book about a missing person," she said. "I was reading a book about a missing person."
+
+"I was reading a book about a missing person," she said. "I was reading a book about a missing person."
+
+"I was reading a book about a
+REFERENCE: She read the entire thing in one evening. When she was finished, she quietly closed the book. She was so stunned she needed to reflect on what she'd read.
+GEN_PPL:   2.0632611383836372 | TIME: 0.7318s
+
+=== Sample 3 ===
+PROMPT:    Tina and her friends were heading to the shop. On the way, someone snatched her bag from her hands.
+GENERATED: 
+
+"I'm sorry, I didn't mean to hurt you," she said. "I just wanted to make sure you were okay."
+
+"I'm fine," he said. "I'm just trying to help you."
+
+"I'm sorry," she said. "I'm sorry I hurt
+REFERENCE: Rather than leaving it, she gave chase. The robber didn't expect her to be so fast, let alone run. He dropped the bag after 100 metres and Tina got her bag back.
+GEN_PPL:   2.451284194246214 | TIME: 0.7511s
+
+=== Sample 4 ===
+PROMPT:    Jimmy had never played football before. He was finally old enough for flag football.
+GENERATED: 
+
+"I was a little bit of a kid," he said. "I was a little bit of a kid. I was a little bit of a kid. I was a little bit of a kid. I was a little bit of a kid. I was a little bit of a kid. I was a
+REFERENCE: He got out on the field, excited to play. He threw the ball to his friend running down the field. He caught it and scored a touchdown.
+GEN_PPL:   1.982351434719286 | TIME: 0.7379s
+
+=== Sample 5 ===
+PROMPT:    John was going to school. John was at the door where the person checked for id.
+GENERATED: 
+
+"I'm going to get you a new car," John said.
+
+"I'm going to get you a new car," John said.
+
+"I'm going to get you a new car," John said.
+
+"I'm going to get you a new car," John said.
+REFERENCE: John had uncontrollable diarrhea. John had pooped his pants. John was so embarrassed that he went home.
+GEN_PPL:   2.101990755191245 | TIME: 0.7421s
+
+=== Sample 6 ===
+PROMPT:    Larry is an older gentleman. He has been battling high blood pressure for quite some time.
+GENERATED:  He's been in the hospital for a few days and he's been in the hospital for a few days. He's been in the hospital for a few days and he's been in the hospital for a few days and he's been in the hospital for a few days and he's been in the hospital for a few
+REFERENCE: One evening after eating his dinner of steak and potatoes. He grabs his chest in serious pain. Larry is rushed to the hospital for help.
+GEN_PPL:   1.83641493414774 | TIME: 0.7522s
+
+=== Sample 7 ===
+PROMPT:    I went on my first coaster yesterday. I was very scared.
+GENERATED:  I was so scared. I was so scared. I was so scared. I was so scared. I was so scared. I was so scared. I was so scared. I was so scared. I was so scared. I was so scared. I was so scared. I was so scared. I was so scared
+REFERENCE: I did not know what to expect. We got strapped in. As soon as we moved I hated it.
+GEN_PPL:   1.4693849556205205 | TIME: 0.7543s
+
+=== Sample 8 ===
+PROMPT:    Jessica like to drink energy drinks. She drank two everyday.
+GENERATED: 
+
+"I'm not going to drink energy drinks," she said. "I'm not going to drink energy drinks."
+
+"I'm not going to drink energy drinks," he said. "I'm not going to drink energy drinks."
+
+"I'm not going to drink energy drinks," she said
+REFERENCE: She knew it was bad for her. She went to the dentist. She found out she had four cavities.
+GEN_PPL:   1.9407910604036007 | TIME: 0.734s
+
+=== Sample 9 ===
+PROMPT:    The man flossed his teeth. His gums bleed.
+GENERATED:  He's a man of the world.
+
+"I'm not going to be a man of the world," he said. "I'm not going to be a man of the world."
+
+"You're not going to be a man of the world," said the man. "You're not going to
+REFERENCE: He spit blood into the sink. His wife saw the blood. His wife made him an appointment with the dentist.
+GEN_PPL:   2.5846924804774476 | TIME: 0.7318s
+
+=== Sample 10 ===
+PROMPT:    Jane was a new elementary school teacher. She worried that the students in her class wouldn't like her.
+GENERATED:  She was a good teacher, but she was also a bad teacher. She was a bad teacher, but she was a good teacher.
+
+"I'm not going to be a bad teacher," she said. "I'm not going to be a bad teacher."
+
+"I'm not going to be a
+REFERENCE: On her first day they seemed to be indifferent to her teaching style. But by the third day Jane noticed a change in her students. The children were less guarded and much more friendly to her.
+GEN_PPL:   2.623447939380698 | TIME: 0.7464s
+
+=== Sample 11 ===
+PROMPT:    My uncle couldn't afford health care. He got sick last year.
+GENERATED:  He had to go to the hospital. He had to go to the hospital. He had to go to the hospital. He had to go to the hospital. He had to go to the hospital. He had to go to the hospital. He had to go to the hospital. He had to go to the hospital.
+REFERENCE: The costs made him go bankrupt. He was still not able to get all the treatment necessary. He passed away poor and desperate.
+GEN_PPL:   1.525275136805137 | TIME: 0.7467s
+
+=== Sample 12 ===
+PROMPT:    Jessica broke her phone by dropping it down a flight of stairs. Rather than be sad, Jessica was happy.
+GENERATED: 
+
+"I'm so happy," she said. "I'm so happy."
+
+"I'm so happy," he said. "I'm so happy."
+
+"I'm so happy," she said. "I'm so happy."
+
+"I'm so happy," he said. "I
+REFERENCE: Jessica had been wanting a new phone for a few weeks. Jessica ordered the newest Samsung Galaxy with express shipping. When her phone arrived the next day, Jessica jumped for joy.
+GEN_PPL:   1.8851986559613936 | TIME: 0.7542s
+
+=== Sample 13 ===
+PROMPT:    Ryan asked Heather to go out with him tonight. She felt like he asked her at the last minute but she agreed to go.
+GENERATED: 
+
+"I'm going to go with you," he said.
+
+"I'm going to go with you," she said.
+
+"I'm going to go with you," he said.
+
+"I'm going to go with you," she said.
+
+"I'm going to go
+REFERENCE: He was nervous and all fidgety. Heather sensed something was up and thought he was about to propose. He told Heather he no longer wanted to date her.
+GEN_PPL:   1.8903899357749958 | TIME: 0.757s
+
+=== Sample 14 ===
+PROMPT:    Katie was making a casserole in home ec class. She had assembled all her ingredients carefully.
+GENERATED:  She had a large pot of water and a large pot of salt. She had a large pot of water and a large pot of salt. She had a large pot of water and a large pot of salt. She had a large pot of water and a large pot of salt. She had a large pot of water and
+REFERENCE: She tried hard because the meal was half her final grade. But poor Katie's casserole was tasteless and burned! Her final grade went down to a "C".
+GEN_PPL:   2.104320028793263 | TIME: 0.795s
+

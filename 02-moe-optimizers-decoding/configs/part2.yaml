@@ -1,0 +1,101 @@
+# configs/part2.yaml — Hyperparameters for Part 2 (Optimizers)
+
+# --- Model (same as Part 1 dense MLP / Variant 1) ---
+model:
+  d_model: 512
+  n_heads: 8
+  n_layers: 6
+  n_ctx: 256
+  d_ff: 2048
+  dropout: 0.1
+
+# --- Dataset: browndw/human-ai-parallel-corpus (single "train" split with columns doc_id, text) ---
+# Documents are assigned to train / val / test by a hash of their id (~98% / 1% / 1%).
+dataset:
+  name: "browndw/human-ai-parallel-corpus"
+  train_split: "train"
+  max_train_tokens: null    # null = the whole corpus (= "1x the dataset"); set a number to subsample it
+  max_val_chunks: 500       # n_ctx-token chunks of the validation split
+  max_test_chunks: 500      # n_ctx-token chunks of the test split (BLEU is computed on the first bleu_samples)
+
+# --- Training (1 pass over the data; LR = linear warm-up + cosine decay over that pass) ---
+training:
+  seed: 42
+  batch_size: 32
+  gradient_accumulation_steps: 2      # effective batch = 64 chunks = 16,384 tokens
+  warmup_frac: 0.05
+  min_lr_ratio: 0.1
+  grad_clip: 1.0
+  eval_batches: null                  # null = whole validation split
+  log_every: 20                       # optimizer steps
+  save_intermediate_ckpts: false      # true: also keep a checkpoint at every 0.1x (10 files per optimizer)
+  num_workers: 2
+
+# --- Optimizer hyper-parameters (NOT tuned; starting points from the respective papers, see the sweep bonus) ---
+optimizers:
+  adamw:                    # Category 1
+    lr: 6.0e-4
+    betas: [0.9, 0.95]
+    eps: 1.0e-8
+    weight_decay: 0.1
+
+  mars:                     # Category 2: variance-reduced AdamW variant (alias: variance_reduced)
+    lr: 1.0e-3
+    betas: [0.95, 0.99]
+    gamma: 0.025
+    weight_decay: 0.1
+
+  lion:                     # Category 3: memory-efficient (alias: memory_efficient)
+    lr: 1.5e-4              # ~AdamW lr / 4
+    betas: [0.9, 0.99]
+    weight_decay: 0.3       # ~AdamW wd x 3
+
+  muon:                     # Category 4: matrix-based (alias: matrix_based)
+    lr: 0.02                # for the hidden weight matrices
+    momentum: 0.95
+    ns_steps: 5
+    weight_decay: 0.01
+    adam_lr: 6.0e-4         # embeddings / LM head / LayerNorm are trained with AdamW
+    adam_weight_decay: 0.1
+
+  sophia:                   # Bonus: Hessian-based (Sophia-G)
+    lr: 4.0e-4
+    betas: [0.965, 0.99]
+    rho: 0.04
+    weight_decay: 0.1
+    hessian_update_interval: 10
+
+# --- Logging ---
+wandb:
+  project: "anlp-a2-part2"
+  entity: null
+  enabled: true
+
+# --- Tokenizer (a fresh BPE for this corpus; NOT the Part 1 Vi/Ja/En tokenizer) ---
+tokenizer:
+  vocab_size: 32000
+  path: "assets/tokenizer_p2.json"
+  train_docs: 30000         # documents used to train the BPE (null = all)
+
+# --- Evaluation (test BLEU of the greedy continuation, run at every 0.1x) ---
+eval:
+  prompt_len: 64
+  gen_len: 32
+  bleu_samples: 256
+
+# --- Crash safety (see src/persist.py) ---
+resume:
+  every_minutes: 10        # local resumable checkpoint (model + optimizer + data position)
+  hub_every_minutes: 30    # backup of that checkpoint to a PRIVATE HF repo "<user>/<hub.repo_prefix>-resume" (needs HF_TOKEN)
+  hub_sync: true
+
+# --- Output ---
+output:
+  ckpt_dir: "assets"
+  assets_dir: "assets"
+  outputs_dir: "outputs"
+
+# --- HuggingFace ---
+hub:
+  push: false
+  repo_prefix: "2024101006-anlp-a2-opt"

@@ -1,0 +1,178 @@
+[
+  {
+    "label": "greedy",
+    "strategy": "greedy",
+    "params": {
+      "k": null,
+      "p": null,
+      "beam_width": null,
+      "temperature": null
+    },
+    "n_samples": 1000,
+    "gen_ppl": 2.038355924687972,
+    "ref_ppl": 30.85517550353583,
+    "accuracy_token_f1": 0.10398563815409423,
+    "bleu": 0.41449398059141146,
+    "distinct_1": 0.025010199918400654,
+    "distinct_2": 0.08638067471886714,
+    "rep_rate_4gram": 0.6402459016393444,
+    "avg_gen_tokens": 64.0,
+    "total_time_s": 744.0634572660015,
+    "avg_time_per_sample_s": 0.7440634572660014,
+    "peak_gpu_mem_MB": 676.2080078125
+  },
+  {
+    "label": "topk_k10",
+    "strategy": "topk",
+    "params": {
+      "k": 10,
+      "p": null,
+      "beam_width": null,
+      "temperature": 1.0
+    },
+    "n_samples": 1000,
+    "gen_ppl": 7.467767770476132,
+    "ref_ppl": 30.85517550353583,
+    "accuracy_token_f1": 0.18036289806039388,
+    "bleu": 0.5640810910477446,
+    "distinct_1": 0.060684597515790285,
+    "distinct_2": 0.3641808573106283,
+    "rep_rate_4gram": 0.02405210310492643,
+    "avg_gen_tokens": 63.778,
+    "total_time_s": 738.5225695650067,
+    "avg_time_per_sample_s": 0.7385225695650067,
+    "peak_gpu_mem_MB": 676.2080078125
+  },
+  {
+    "label": "topk_k50",
+    "strategy": "topk",
+    "params": {
+      "k": 50,
+      "p": null,
+      "beam_width": null,
+      "temperature": 1.0
+    },
+    "n_samples": 1000,
+    "gen_ppl": 13.223636634006855,
+    "ref_ppl": 30.85517550353583,
+    "accuracy_token_f1": 0.1763962717540735,
+    "bleu": 0.4478637049447216,
+    "distinct_1": 0.08170233871275419,
+    "distinct_2": 0.48221682061254256,
+    "rep_rate_4gram": 0.007537672108968924,
+    "avg_gen_tokens": 63.669,
+    "total_time_s": 737.512619465005,
+    "avg_time_per_sample_s": 0.7375126194650049,
+    "peak_gpu_mem_MB": 676.2080078125
+  },
+  {
+    "label": "topp_p0.8",
+    "strategy": "topp",
+    "params": {
+      "k": null,
+      "p": 0.8,
+      "beam_width": null,
+      "temperature": 1.0
+    },
+    "n_samples": 1000,
+    "gen_ppl": 13.590117148706204,
+    "ref_ppl": 30.85517550353583,
+    "accuracy_token_f1": 0.17503484794693897,
+    "bleu": 0.3669330965089737,
+    "distinct_1": 0.10238881030960238,
+    "distinct_2": 0.5134750636183301,
+    "rep_rate_4gram": 0.007826758965420857,
+    "avg_gen_tokens": 63.614,
+    "total_time_s": 739.1480106729996,
+    "avg_time_per_sample_s": 0.7391480106729996,
+    "peak_gpu_mem_MB": 676.2080078125
+  },
+  {
+    "label": "topp_p0.95",
+    "strategy": "topp",
+    "params": {
+      "k": null,
+      "p": 0.95,
+      "beam_width": null,
+      "temperature": 1.0
+    },
+    "n_samples": 1000,
+    "gen_ppl": 29.53767915694858,
+    "ref_ppl": 30.85517550353583,
+    "accuracy_token_f1": 0.16396243962316126,
+    "bleu": 0.1773770282339137,
+    "distinct_1": 0.14681037574212058,
+    "distinct_2": 0.6349167632172693,
+    "rep_rate_4gram": 0.003997061441937055,
+    "avg_gen_tokens": 63.52,
+    "total_time_s": 740.0461296900007,
+    "avg_time_per_sample_s": 0.7400461296900007,
+    "peak_gpu_mem_MB": 676.2080078125
+  },
+  {
+    "label": "beam_w1",
+    "strategy": "beam",
+    "params": {
+      "k": null,
+      "p": null,
+      "beam_width": 1,
+      "temperature": null
+    },
+    "n_samples": 1000,
+    "gen_ppl": 2.038355924687972,
+    "ref_ppl": 30.85517550353583,
+    "accuracy_token_f1": 0.10398563815409423,
+    "bleu": 0.41449398059141146,
+    "distinct_1": 0.025010199918400654,
+    "distinct_2": 0.08638067471886714,
+    "rep_rate_4gram": 0.6402459016393444,
+    "avg_gen_tokens": 64.0,
+    "total_time_s": 746.6291142080036,
+    "avg_time_per_sample_s": 0.7466291142080036,
+    "peak_gpu_mem_MB": 676.59375
+  },
+  {
+    "label": "beam_w2",
+    "strategy": "beam",
+    "params": {
+      "k": null,
+      "p": null,
+      "beam_width": 2,
+      "temperature": null
+    },
+    "n_samples": 1000,
+    "gen_ppl": 1.8872010631841698,
+    "ref_ppl": 30.85517550353583,
+    "accuracy_token_f1": 0.09422749313066765,
+    "bleu": 0.4380920785066909,
+    "distinct_1": 0.02417737672044481,
+    "distinct_2": 0.08044958492677921,
+    "rep_rate_4gram": 0.6347946967511776,
+    "avg_gen_tokens": 63.901,
+    "total_time_s": 871.6179498530055,
+    "avg_time_per_sample_s": 0.8716179498530054,
+    "peak_gpu_mem_MB": 724.59619140625
+  },
+  {
+    "label": "beam_w4",
+    "strategy": "beam",
+    "params": {
+      "k": null,
+      "p": null,
+      "beam_width": 4,
+      "temperature": null
+    },
+    "n_samples": 1000,
+    "gen_ppl": 1.7467723800679351,
+    "ref_ppl": 30.85517550353583,
+    "accuracy_token_f1": 0.08395951293053887,
+    "bleu": 0.38384156442056827,
+    "distinct_1": 0.023811154487135583,
+    "distinct_2": 0.07303226409363829,
+    "rep_rate_4gram": 0.6729944017509595,
+    "avg_gen_tokens": 63.824,
+    "total_time_s": 1313.610292096003,
+    "avg_time_per_sample_s": 1.3136102920960029,
+    "peak_gpu_mem_MB": 832.4443359375
+  }
+]

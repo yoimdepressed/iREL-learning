@@ -1,0 +1,137 @@
+=== Sample 0 ===
+PROMPT:    David had achieved his lifelong goal. He had just become a pilot!
+GENERATED: 
+
+A few months before this story emerged, he was asked: "Is it the story of my mother?" "It's a story," said John Foster. "It's very strange." In response he added, "Yes, my mother."
+
+When he was asked what he thought had led his mother to
+REFERENCE: He had learned how to fly many kinds of planes. He decided to buy a small plane of his own. He couldn't wait to get up in the air.
+GEN_PPL:   12.407179052472769 | TIME: 0.737s
+
+=== Sample 1 ===
+PROMPT:    Dave went to Mammoth Mountain to go skiing. He put on his boots, skis and goggles.
+GENERATED:  He asked for a place to ski once he reached a higher speed. He made a turn at 1,000 feet and walked a kilometre per hour over the slope. He said he hadn't come far before he saw another mountain. When Mammoth came out, a small party of five to six men sat in
+REFERENCE: With great excitement, he climbed into the chair lift. There was a foot of fresh powder from a recent storm. Dave jumped off the chair lift and took off down the mountain.
+GEN_PPL:   17.8358643409259 | TIME: 0.7441s
+
+=== Sample 2 ===
+PROMPT:    Harriet was reading a great book. It was a mystery about a missing person.
+GENERATED:  'He had two boys that he used as his schoolroom, and a boy who was a teacher. His father, a man who would have lived for a while, had a brother and a sister.' She asked the man to come and sit with her. 'It was like sitting in a schoolroom reading my book
+REFERENCE: She read the entire thing in one evening. When she was finished, she quietly closed the book. She was so stunned she needed to reflect on what she'd read.
+GEN_PPL:   14.450322931981322 | TIME: 0.74s
+
+=== Sample 3 ===
+PROMPT:    Tina and her friends were heading to the shop. On the way, someone snatched her bag from her hands.
+GENERATED: 
+
+"What did I tell you?" she demanded.
+
+You probably know something that needs repeating, so that you could repeat or give some kind of explanation, but it just so happens that you are the one with the problem?
+
+"They came out," said Tat, watching her closely.
+
+
+REFERENCE: Rather than leaving it, she gave chase. The robber didn't expect her to be so fast, let alone run. He dropped the bag after 100 metres and Tina got her bag back.
+GEN_PPL:   13.78039798621555 | TIME: 0.7473s
+
+=== Sample 4 ===
+PROMPT:    Jimmy had never played football before. He was finally old enough for flag football.
+GENERATED:  He was old enough for basketball. He got a wife and kids. When he was not there, he played in a football uniform.
+
+Jerry Bray Jr.
+
+“He wore an old black shirt and a black tie. I remember thinking that would be a nice color. But he had no ties
+REFERENCE: He got out on the field, excited to play. He threw the ball to his friend running down the field. He caught it and scored a touchdown.
+GEN_PPL:   11.801041720702125 | TIME: 0.7493s
+
+=== Sample 5 ===
+PROMPT:    John was going to school. John was at the door where the person checked for id.
+GENERATED:  and found the other boy. John said "You must have been to the school. You must be able to walk away from the building and it's a lot of work for a young boy."
+
+Two young boys came up the stairs. They all went to the bathroom and cleaned the bathroom. But it was ra
+REFERENCE: John had uncontrollable diarrhea. John had pooped his pants. John was so embarrassed that he went home.
+GEN_PPL:   13.33470690777104 | TIME: 0.7374s
+
+=== Sample 6 ===
+PROMPT:    Larry is an older gentleman. He has been battling high blood pressure for quite some time.
+GENERATED:  One month ago, at 13 years of age, he suffered an unexpected stroke of the heart and was in the hospital for an angiography. Dr. Larry is extremely compassionate and extremely patient. He takes every patient in the world on a personal level. If a loved one has a stroke, his stroke is less than 50 percent
+REFERENCE: One evening after eating his dinner of steak and potatoes. He grabs his chest in serious pain. Larry is rushed to the hospital for help.
+GEN_PPL:   11.007787341836565 | TIME: 0.7722s
+
+=== Sample 7 ===
+PROMPT:    I went on my first coaster yesterday. I was very scared.
+GENERATED:  I had been out all morning and I only had one good break. You look more beautiful after running down a hill. You know, something you get done in the hot weather, but you don't give in to love until you're going back up again when you look really better.
+
+So I got up this
+REFERENCE: I did not know what to expect. We got strapped in. As soon as we moved I hated it.
+GEN_PPL:   22.379155737052777 | TIME: 0.7373s
+
+=== Sample 8 ===
+PROMPT:    Jessica like to drink energy drinks. She drank two everyday.
+GENERATED:  It was a great opportunity to go to the doctor. I was so sad because she was still having pain (after her doctor had already taken her home during her first night in the hospital). It was amazing. All the patients were good patients and I knew they had to drink. It made me think of this other medicine
+REFERENCE: She knew it was bad for her. She went to the dentist. She found out she had four cavities.
+GEN_PPL:   22.057543066301367 | TIME: 0.7353s
+
+=== Sample 9 ===
+PROMPT:    The man flossed his teeth. His gums bleed.
+GENERATED: 
+
+"Well," said a strong man, "we got a lot o'
+blood to make up for this. Have you two got any
+blood to pay me?"
+
+"We got." The tall, lean man with the long nose looked
+at him warily, whose hair was now quite bald
+REFERENCE: He spit blood into the sink. His wife saw the blood. His wife made him an appointment with the dentist.
+GEN_PPL:   15.58864015446356 | TIME: 0.7422s
+
+=== Sample 10 ===
+PROMPT:    Jane was a new elementary school teacher. She worried that the students in her class wouldn't like her.
+GENERATED:  She would be a disaster to others.
+
+In the next week, the two students returned to the school with their children in tow.
+
+"That's it! We've got my new teacher!"
+
+"I'm just afraid you won't get her, Mom. You're afraid she'll want to
+REFERENCE: On her first day they seemed to be indifferent to her teaching style. But by the third day Jane noticed a change in her students. The children were less guarded and much more friendly to her.
+GEN_PPL:   11.554642310995627 | TIME: 0.7474s
+
+=== Sample 11 ===
+PROMPT:    My uncle couldn't afford health care. He got sick last year.
+GENERATED:  He had a family of six who was struggling and did not get it. He said: 'My Uncle's health care is very expensive. But we have an insurance company and someone is going to pay for your stay. He has never been given a treatment and nobody has paid for it. He says he will die a
+REFERENCE: The costs made him go bankrupt. He was still not able to get all the treatment necessary. He passed away poor and desperate.
+GEN_PPL:   14.949225044055316 | TIME: 0.7429s
+
+=== Sample 12 ===
+PROMPT:    Jessica broke her phone by dropping it down a flight of stairs. Rather than be sad, Jessica was happy.
+GENERATED: 
+
+But as they were approaching their last destination, a door opened and they heard footsteps coming closer. A hand on the door spoke again, this time as a human.
+
+"Where's your mom?"
+
+"Why, your mom?"
+
+"Oh, my goodness," Jason said, "but
+REFERENCE: Jessica had been wanting a new phone for a few weeks. Jessica ordered the newest Samsung Galaxy with express shipping. When her phone arrived the next day, Jessica jumped for joy.
+GEN_PPL:   9.350967666563152 | TIME: 0.7452s
+
+=== Sample 13 ===
+PROMPT:    Ryan asked Heather to go out with him tonight. She felt like he asked her at the last minute but she agreed to go.
+GENERATED:  "My, you're not getting on my nerves, are you?"
+
+She nodded. "I'm tired of being down-and-off with you. You are the last one I ever sent to college."
+
+He smiled, taking a deep pull of his hair, and shook her head.
+
+
+REFERENCE: He was nervous and all fidgety. Heather sensed something was up and thought he was about to propose. He told Heather he no longer wanted to date her.
+GEN_PPL:   9.750355010485357 | TIME: 0.7627s
+
+=== Sample 14 ===
+PROMPT:    Katie was making a casserole in home ec class. She had assembled all her ingredients carefully.
+GENERATED:  After setting the casserole into a shallow dish, she turned on the cooking instrument. She prepared it for herself again. She put the dishes on the stove. Then she spread the sauce over the dish. The casserole was on the stove, but she did not eat anything there. She would eat something else
+REFERENCE: She tried hard because the meal was half her final grade. But poor Katie's casserole was tasteless and burned! Her final grade went down to a "C".
+GEN_PPL:   9.725280915738246 | TIME: 0.7526s
+

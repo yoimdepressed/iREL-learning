@@ -1,0 +1,34 @@
+[project]
+name = "lm-lab"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    # Core framework
+    "torch>=2.9.0",
+    "transformers>=4.57.0",
+    "datasets>=5.0.1",
+    "tokenizers>=0.23.2",
+    # Logging & experiment tracking
+    "wandb>=0.29.0",
+    "huggingface-hub>=0.30.0",
+    # Evaluation
+    "sacrebleu>=2.4.0",
+    "evaluate>=0.4.0",
+    # Utilities
+    "einops>=0.8.0",
+    "tqdm>=4.67.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.9.0",
+    "pyyaml>=6.0.3",
+]
+
+# Install the CUDA build of PyTorch on Linux and Windows.
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu126", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true

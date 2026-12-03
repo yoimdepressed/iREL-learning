@@ -1,0 +1,144 @@
+=== Sample 0 ===
+PROMPT:    David had achieved his lifelong goal. He had just become a pilot!
+GENERATED: 
+
+A few months before this story emerged, for the first time Kim saw a photo of him on a sports-television set.
+
+Kim decided to have a movie at an movies club called Watford Expo and this is what resulted.
+
+Simply put, we are here to witness the incredible
+REFERENCE: He had learned how to fly many kinds of planes. He decided to buy a small plane of his own. He couldn't wait to get up in the air.
+GEN_PPL:   24.843293414576895 | TIME: 0.732s
+
+=== Sample 1 ===
+PROMPT:    Dave went to Mammoth Mountain to go skiing. He put on his boots, skis and goggles.
+GENERATED:  Anyone with cat eyes will have a nightmare of getting a knife right in their lips. Svana was on the sidewalk near Mandalay during the event.
+
+
+“Paul had a cold”
+
+The shower flooded with steam from the rain, and Jeet did as he was told. He made a
+REFERENCE: With great excitement, he climbed into the chair lift. There was a foot of fresh powder from a recent storm. Dave jumped off the chair lift and took off down the mountain.
+GEN_PPL:   42.073316956827895 | TIME: 0.7418s
+
+=== Sample 2 ===
+PROMPT:    Harriet was reading a great book. It was a mystery about a missing person.
+GENERATED:  'He had two planes that were leaving into Pittsburgh.' The first was later found at the Wilmington Post Office and crime rooms. In 1918 this coffin was found with a whopper of poetry – Matt Ewart – on its chest. It had been found in his room at about 12.15 p.m.
+REFERENCE: She read the entire thing in one evening. When she was finished, she quietly closed the book. She was so stunned she needed to reflect on what she'd read.
+GEN_PPL:   46.73594901401848 | TIME: 0.7308s
+
+=== Sample 3 ===
+PROMPT:    Tina and her friends were heading to the shop. On the way, someone snatched her bag from her hands.
+GENERATED: 
+
+"What did I tell you?" she demanded.
+
+You probably know something besides what this girl wore as a cover—so why not? That's why you guys aren't going to be seeing her anymore—but the reason you're working so hard in front of me is also because tonight's party may
+REFERENCE: Rather than leaving it, she gave chase. The robber didn't expect her to be so fast, let alone run. He dropped the bag after 100 metres and Tina got her bag back.
+GEN_PPL:   19.122921232006487 | TIME: 0.7403s
+
+=== Sample 4 ===
+PROMPT:    Jimmy had never played football before. He was finally old enough for flag football.
+GENERATED:  He was convinced that the Jets were going to lift Troy Falcons helmet for the century of "America's Best Dentists." I wonder if Jay Jornal is alive today?
+
+The Dallas Cowboys were mad at Vince Young for charging staff for the rights of autistic children and for his silliness. The Giants
+REFERENCE: He got out on the field, excited to play. He threw the ball to his friend running down the field. He caught it and scored a touchdown.
+GEN_PPL:   53.390992893135866 | TIME: 0.7372s
+
+=== Sample 5 ===
+PROMPT:    John was going to school. John was at the door where the person checked for id.
+GENERATED:  and found the uA. ...
+ > |
+
+HITPD ALWAYS CONSIDER COPSAES -- FIRST PHILIPPINES
+
+Staudin presided over the Mao PTK on May 12th and read "history."
+
+That evening he delivered his proven protocol
+
+notes that
+REFERENCE: John had uncontrollable diarrhea. John had pooped his pants. John was so embarrassed that he went home.
+GEN_PPL:   123.9751613663461 | TIME: 0.7339s
+
+=== Sample 6 ===
+PROMPT:    Larry is an older gentleman. He has been battling high blood pressure for quite some time.
+GENERATED:  One month ago, initially known to have missed his annual exam in an effort to fight back from the emergency. He got into pain bands with his wife, She was ready for a fight, but his wife not only won her disease-free rep, she helped found the "Wey Falling" coalition, that helped
+REFERENCE: One evening after eating his dinner of steak and potatoes. He grabs his chest in serious pain. Larry is rushed to the hospital for help.
+GEN_PPL:   53.997248220989576 | TIME: 0.7418s
+
+=== Sample 7 ===
+PROMPT:    I went on my first coaster yesterday. I was very scared.
+GENERATED:  I had been preparing the bird for 25 minutes. So I turned it about as best I could and shot the bird about 15 metres from the pit. I had now caught the long come back. I heard my daughters talk of making the other coaster so bad. Everything about her was upset about. She was very agitated
+REFERENCE: I did not know what to expect. We got strapped in. As soon as we moved I hated it.
+GEN_PPL:   36.97605349140905 | TIME: 0.7417s
+
+=== Sample 8 ===
+PROMPT:    Jessica like to drink energy drinks. She drank two everyday.
+GENERATED:  Surprisingly, she had not made him fat a single day since she was just trying to pretend she didn't vomit.
+
+Her behavior was very unhealthy, had nothing to do with a person's status, etc. It was really the image of being your family and, most importantly, your sister. This was backed
+REFERENCE: She knew it was bad for her. She went to the dentist. She found out she had four cavities.
+GEN_PPL:   31.249436461050873 | TIME: 0.728s
+
+=== Sample 9 ===
+PROMPT:    The man flossed his teeth. His gums bleed.
+GENERATED: 
+
+"Well," said a he, "it seems that's the beginning of something that actually seems like a great thing."
+
+"Who's that already?" The handsome fellow mentioned John and did not say nothing, except to say that he had probably lost his town; but I wonder if he'll stay at
+REFERENCE: He spit blood into the sink. His wife saw the blood. His wife made him an appointment with the dentist.
+GEN_PPL:   26.004604058866395 | TIME: 0.7655s
+
+=== Sample 10 ===
+PROMPT:    Jane was a new elementary school teacher. She worried that the students in her class wouldn't like her.
+GENERATED:  She would be a slave to aspersions and prosecution. L-64
+
+Seniors still hold long potential savings accounts in the B5Me slots. The classes at B5Me began in the fall of 2008.
+
+Female SGP Girls came into town. When you see them for the first time,
+REFERENCE: On her first day they seemed to be indifferent to her teaching style. But by the third day Jane noticed a change in her students. The children were less guarded and much more friendly to her.
+GEN_PPL:   63.55762797335856 | TIME: 0.7498s
+
+=== Sample 11 ===
+PROMPT:    My uncle couldn't afford health care. He got sick last year.
+GENERATED:  Immediately he stopped taking medications."
+
+" _Murdered?_ "
+
+" 'Murdered,' he said, and while amply illustrating the essence of his life, I'm sorry to say there are many shortcomings. At the worst, we are losing the children who've been raised by the Kahng
+REFERENCE: The costs made him go bankrupt. He was still not able to get all the treatment necessary. He passed away poor and desperate.
+GEN_PPL:   22.591263204882104 | TIME: 0.7372s
+
+=== Sample 12 ===
+PROMPT:    Jessica broke her phone by dropping it down a flight of stairs. Rather than be sad, Jessica was happy.
+GENERATED: 
+
+But as they were approaching midway, both men are startled by the suddenness of the change in circumstance.
+
+Jeffries, a man named Cody Kim, is lost in thought as he hears a strangled scream – the last of the Foxes on the roof – as Jon Fleming, the dental student
+REFERENCE: Jessica had been wanting a new phone for a few weeks. Jessica ordered the newest Samsung Galaxy with express shipping. When her phone arrived the next day, Jessica jumped for joy.
+GEN_PPL:   30.547268896968486 | TIME: 0.7553s
+
+=== Sample 13 ===
+PROMPT:    Ryan asked Heather to go out with him tonight. She felt like he asked her at the last minute but she agreed to go.
+GENERATED:  "My, you're not getting on my nerves, gouging me on my nerves."
+
+"Is that what you do to yourself?"
+
+"I don't need a weekly book Club monthly tea."
+
+He rubbed his stomach. "It's good to know you're healthy."
+
+"
+REFERENCE: He was nervous and all fidgety. Heather sensed something was up and thought he was about to propose. He told Heather he no longer wanted to date her.
+GEN_PPL:   13.47504713661751 | TIME: 0.7601s
+
+=== Sample 14 ===
+PROMPT:    Katie was making a casserole in home ec class. She had assembled all her ingredients carefully.
+GENERATED:  After setting the cutting board aside, she sat down to help out bachelors with another mama’s treat.”
+
+A few seconds later, she launched into a lyrical passage that grabbed heavy-handedness. “I, like many women in the running for high office for election, found the rules of
+REFERENCE: She tried hard because the meal was half her final grade. But poor Katie's casserole was tasteless and burned! Her final grade went down to a "C".
+GEN_PPL:   31.938459824170724 | TIME: 0.7375s
+

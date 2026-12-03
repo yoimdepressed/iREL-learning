@@ -1,0 +1,120 @@
+[vi] SRC: Điều trị cúm
+     HYP: Treatment of m
+     REF: Treatment against influenza
+
+[vi] SRC: Giờ hành chính: Giờ hành chính: từ 9 là để 1 giờ chiều và từ 2 đến 5 PM, Thứ Hai đến Thứ Sáu lúc khai mạc đến Công: từ 9 là. đến 1 giờ chiều .., tư thư hai đên thư sau
+     HYP: Office Hours: Office Hours: from 9 is to 1 hour, Monday to 5 PM, Monday to Friday at the end of 9 am. to 1 hour of the box. to 1 hour of the two-time folder ..
+     REF: Office Hours: Office hours: from 9 am to 1 p.m and from 2 to 5 pm, Monday to Friday Opening time to the Public: from 9 a.m. to 1 p.m.., from Monday to Friday
+
+[vi] SRC: Số mô hình: LC85
+     HYP: Model Number: LC85
+     REF: Model Number: LC85
+
+[vi] SRC: 6.Grey, đen, đỏ, cam là màu có sẵn
+     HYP: 6.Grey, black, red, orange is available
+     REF: 6.Grey ,black , red , orange are available color
+
+[vi] SRC: Tên: cáp j1962
+     HYP: Name: J1962 Cable
+     REF: Name: j1962 cable
+
+[vi] SRC: Hiệu thuốc Dịch vụ ô tô Ngân hàng Giao đồ ăn Hộp đêm Trung tâm mua sắm Phòng tập thể dục Khách sạn Rạp chiếu phim
+     HYP: Car Service Banks Night Restaurant Shopping Mall Shopping Mall Club Hotel R Building
+     REF: Pharmacy Car Service Bank Meal Delivery Night Club Shopping Mall Gym Hotel Movie Theater
+
+[vi] SRC: 6. Độ tin cậy cao hơn
+     HYP: 6. High reliability
+     REF: 6. Higher reliability
+
+[vi] SRC: Top > Kiến thức / Công nghệ > Bảng thông tin
+     HYP: Top > Science > Information > Information
+     REF: Top > Knowledge/Technology > Forum
+
+[vi] SRC: 2) chúng tôi có thể làm cho một khuôn mẫu cho desgin đặc biệt của bạn.
+     HYP: 2) We can make a sample for your special mold.
+     REF: 2) we can make a mould for your special desgin.
+
+[vi] SRC: Loại giường 4 giường đôi
+     HYP: Bed type(s) 4 double beds
+     REF: Bed type(s) 4 double beds
+
+[vi] SRC: Có dịch vụ cuối tuần tháng ba-tháng mười 2019.
+     HYP: There are three months of three-month-month-day 2019.
+     REF: Available weekend service March – October 2019.
+
+[vi] SRC: An sinh xã hội thực hiện bao nhiêu lần siêu âm trong khi mang thai?
+     HYP: How many times are the real social life when bring the dream?
+     REF: How many ultrasound scans does Social Security perform during pregnancy?
+
+[vi] SRC: Tempo Giá du lịch ở Bhubaneswar
+     HYP: The Travel of Travel in Texasub nhau
+     REF: Tempo Traveller Price in Bhubaneswar
+
+[vi] SRC: Cô kết hôn với McDonald Perry, một thẩm phán và nhà lập pháp và họ có bảy người con.
+     HYP: She was born with Mc cô Perry, a bustry and a solution and they have seven people.
+     REF: She married McDonald Perry, a judge and legislator and they had seven children.
+
+[vi] SRC: Du lịch Singapore – Visit Singapore Trang Chính Thức
+     HYP: Singapore Travel – Visit Singapore Official Site
+     REF: Getting to Singapore - Visit Singapore Official Site
+
+[ja] SRC: インフルエンザの治療
+     HYP: The treatment of the full-storm
+     REF: Treatment against influenza
+
+[ja] SRC: 営業時間: 営業時間: から 9 にしています 1 p.mとから 2 に 5 午後, 公開までの時間を開く月曜日〜金曜日: から 9 A.M. に 1 p.m .., 月曜日から金曜日
+     HYP: Office Hours: from 9 to 9 to 5pm, from 5pm, Monday to Friday: from 9 A.M.m. to 1 p.m.., Monday to 1 p.m..
+     REF: Office Hours: Office hours: from 9 am to 1 p.m and from 2 to 5 pm, Monday to Friday Opening time to the Public: from 9 a.m. to 1 p.m.., from Monday to Friday
+
+[ja] SRC: モデル番号: LC85
+     HYP: Model Number: LC85
+     REF: Model Number: LC85
+
+[ja] SRC: 6.Grey、黒、赤、オレンジは利用できる色です
+     HYP: 6.Grey, black, red, orange is available
+     REF: 6.Grey ,black , red , orange are available color
+
+[ja] SRC: 名前: j1962ケーブル
+     HYP: Name: J1962 Cable
+     REF: Name: j1962 cable
+
+[ja] SRC: 薬局 ハイヤー サービス 銀行 宅配/出前 ナイトクラブ ショッピング モール スポーツジム ホテル 映画館
+     HYP: Medical Services Banks / front-food Club Shopping Mall Shopping Mall Hotel Movie
+     REF: Pharmacy Car Service Bank Meal Delivery Night Club Shopping Mall Gym Hotel Movie Theater
+
+[ja] SRC: 6. より高い信頼性
+     HYP: 6. High reliability
+     REF: 6. Higher reliability
+
+[ja] SRC: トップ > 知識・技術 > 掲示板
+     HYP: Top > Technical > News > Newsboard
+     REF: Top > Knowledge/Technology > Forum
+
+[ja] SRC: 2) 私達はあなたの特別なdesginのための型を作ってもいいです。
+     HYP: 2) We can make your special one for your special one.
+     REF: 2) we can make a mould for your special desgin.
+
+[ja] SRC: ベッドタイプ ダブルベッド4台
+     HYP: Bed type(s) 4 full beds
+     REF: Bed type(s) 4 double beds
+
+[ja] SRC: 2019年3月~10月の週末サービスをご利用いただけます。
+     HYP: You can use the three-month week service for 2019.
+     REF: Available weekend service March – October 2019.
+
+[ja] SRC: 社会保障は妊娠中に超音波スキャンを何回実行しますか？
+     HYP: What does the social work during the future of the disease work?
+     REF: How many ultrasound scans does Social Security perform during pregnancy?
+
+[ja] SRC: ブバネシュワールのテンポトラベラー価格
+     HYP: Bible Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar Gazar G
+     REF: Tempo Traveller Price in Bhubaneswar
+
+[ja] SRC: その後、巡回裁判所裁判官及び議員だったマクドナルド・ペリーと結婚し、7人の子供をもうけた。
+     HYP: After then, the Likle's Church and the Makel's Bakel, and the first child of the 7 children.
+     REF: She married McDonald Perry, a judge and legislator and they had seven children.
+
+[ja] SRC: シンガポールへの行き方 - Visit Singapore 公式サイト
+     HYP: Go to Singapore - Visit Singapore Official Site
+     REF: Getting to Singapore - Visit Singapore Official Site
+

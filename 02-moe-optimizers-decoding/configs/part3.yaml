@@ -1,0 +1,54 @@
+# configs/part3.yaml — Hyperparameters for Part 3 (Decoding Strategies)
+
+seed: 42
+
+# --- Model (pretrained, no training) ---
+model:
+  name: "EleutherAI/pythia-160m"
+  revision: "main"
+
+# --- Dataset ---
+dataset:
+  name: "hamishivi/ROCStories"
+  split: "test"            # falls back to the first available split if "test" does not exist
+  min_samples: 1000
+  max_samples: 1000        # use exactly 1000 for eval (>= 1000 samples)
+  prompt_sentences: 2      # the first 2 sentences are the prompt, the other 3 are the reference
+
+# --- Generation ---
+generation:
+  max_new_tokens: 64     # 3 reference sentences are ~40-50 tokens; 100 works too but ~1.5x slower
+  prompt_length: 50      # max tokens of the prompt (longer prompts are truncated)
+
+# --- Decoding strategy params: every combination below is run by `--strategy all` ---
+strategies:
+  greedy: {}
+
+  topk:
+    k: [10, 50]
+    temperature: [1.0]
+
+  topp:
+    p: [0.8, 0.95]
+    temperature: [1.0]
+
+  beam:
+    widths: [1, 2, 4]
+
+# --- Output ---
+output:
+  generations_dir: "outputs/part3_generations"   # FULL raw generations (.jsonl.gz) -> upload to HF (git-ignored)
+  samples_dir: "assets/part3_samples"            # first 15 generations per run as text (small, committed)
+  n_sample_lines: 15
+  results_file: "assets/part3_results.json"      # perplexity / accuracy / timing
+  assets_dir: "assets"
+
+# --- Logging ---
+wandb:
+  project: "anlp-a2-part3"
+  entity: null
+  enabled: true
+
+# --- HuggingFace ---
+hub:
+  repo_prefix: "2024101006-anlp-a2"   # -> dataset repo "<you>/2024101006-anlp-a2-p3-generations"
