@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+LinguaFranca_Phase1.ipynb
+
+# Large / regenerable artifacts (shipped via kaggle_upload/ bundle or Hugging Face instead)
+data/
+kaggle_upload/
+outputs/*/probes/
+outputs/probing/test_predictions.csv
+*_results.zip
+
+# extracted Kaggle run outputs (large; summaries live in outputs/pipeline/)
+pipeline_results/
+pipeline_results*.zip
+pipeline_results*/
+
+/pipeline_tfidf_*/
+# local-only: large Kaggle feature dumps (see imppoints.md §0 "Not in git") and scratch helpers
+outputs/features/
+outputs/patching/probe_tracing_tfidf/*/features.npz
+scratch/
+create_kaggle_phase4_patching_local_backup.ipynb
