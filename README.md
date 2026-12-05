@@ -9,7 +9,10 @@ it when it goes wrong:
    01            02·A           02·B            02·C                     03
 ```
 
-Before the code there are my **[concept notes](00-concepts/)**, short write-ups
+It started at the iREL summer bootcamp, where seniors taught us the basics,
+LLM fine-tuning, agents and how to use the ADA GPU cluster
+(**[bootcamp notes](04-summer-bootcamp/)**). Before the code there are my
+**[concept notes](00-concepts/)**, short write-ups
 of the theory: tokenization, positional encodings, attention variants (KV
 cache, GQA, MLA, linear attention), normalization, FFNs and MoE, and optimizers.
 Each one links to where I implemented it.
@@ -22,6 +25,7 @@ Each one links to where I implemented it.
 | [02·B](02-moe-optimizers-decoding/#b-optimizers) | **Optimizers** | AdamW, MARS, Lion, Muon, Sophia-G written from scratch, plus a learning-rate sweep | Muon is ~1.8× more data-efficient than AdamW. MARS only looked worse until its learning rate was tuned. |
 | [02·C](02-moe-optimizers-decoding/#c-decoding) | **Decoding** | Greedy, beam (1/2/4), top-k, top-p on Pythia-160M, without `generate()` | The most probable text loops; wider beams loop more. top-k 10 is the best balance. |
 | [03](03-linguafranca-hop-probes/) | **Research project: LinguaFranca** | Probing an LLM's hidden states to catch a wrong reasoning step in multi-hop RAG, then repairing it with retrieval | A linear probe spots failing hops at AUROC 0.95 vs ≤0.78 for 3B–8B LLM judges, and lifts accuracy from 34% to 54%. |
+| [04](04-summer-bootcamp/) | **Summer bootcamp notes** | What the iREL seniors taught us in the summer: NN basics, LLM fine-tuning (LoRA/QLoRA, RLHF/DPO/GRPO), prompting, scaling laws, agents and MCP, microservices, and using the ADA GPU cluster | Where it all started. |
 
 ---
 
@@ -103,6 +107,7 @@ Data, hidden states and probes are on Hugging Face:
 01-transformers-from-scratch/   encoder–decoder Transformer + BLT, from basic PyTorch ops
 02-moe-optimizers-decoding/     one uv project: MoE (part1), optimizers (part2), decoding (part3)
 03-linguafranca-hop-probes/     team research project: probes, causal analysis, probe-triggered RAG
+04-summer-bootcamp/             notes from the iREL summer bootcamp, taught by seniors
 ```
 
 Each folder has its own README with setup, commands and results.
