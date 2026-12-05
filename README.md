@@ -9,8 +9,14 @@ it when it goes wrong:
    01            02·A           02·B            02·C                     03
 ```
 
+Before the code there are my **[concept notes](00-concepts/)**, short write-ups
+of the theory: tokenization, positional encodings, attention variants (KV
+cache, GQA, MLA, linear attention), normalization, FFNs and MoE, and optimizers.
+Each one links to where I implemented it.
+
 | # | Topic | What's inside | Headline finding |
 |---|---|---|---|
+| [00](00-concepts/) | **Concept notes** | 7 short notes on the theory, from RNNs → Transformers to Muon | Most of a model's parameters sit in the FFN (~57%), not attention, which is exactly why MoE targets it. |
 | [01](01-transformers-from-scratch/) | **Transformers from scratch** | Attention, MHA, GQA, RoPE, RMSNorm, BPE and a Byte Latent Transformer, all hand-written. A one-component-at-a-time ablation. | Tokenization beat every architectural change: byte-level BLT got 98.5% bit accuracy vs ~0.64 for BPE models. I also found and proved a causal leak in BLT's patching. |
 | [02·A](02-moe-optimizers-decoding/#a-mixture-of-experts) | **Mixture of Experts** | 5 FFN variants (dense, top-1, top-2, shared+routed, equal-active) in a Vi/Ja→En translation model | Quality follows *active* parameters. A shared expert matches dense with 18% less compute. Experts don't split by language. |
 | [02·B](02-moe-optimizers-decoding/#b-optimizers) | **Optimizers** | AdamW, MARS, Lion, Muon, Sophia-G written from scratch, plus a learning-rate sweep | Muon is ~1.8× more data-efficient than AdamW. MARS only looked worse until its learning rate was tuned. |
@@ -93,6 +99,7 @@ Data, hidden states and probes are on Hugging Face:
 ## Repository layout
 
 ```
+00-concepts/                    my notes on the theory, one file per topic
 01-transformers-from-scratch/   encoder–decoder Transformer + BLT, from basic PyTorch ops
 02-moe-optimizers-decoding/     one uv project: MoE (part1), optimizers (part2), decoding (part3)
 03-linguafranca-hop-probes/     team research project: probes, causal analysis, probe-triggered RAG
